@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap');
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  font-family: 'DM Sans', 'Cairo', sans-serif;
+  color: #171717;
+  background: #f7f6f3;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; background: #f7f6f3; }
+button, input, select, textarea { font: inherit; }
+
+/* The display serif is intentionally reserved for the italic second hero line. */
+.estore-display { font-family: 'Playfair Display', 'Cairo', serif; }
+
+/* Use the same clean sans-serif style as "Everything you need" for section headings. */
+.estore-section-title {
+  font-family: 'DM Sans', 'Cairo', sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.045em;
+}
+
+.dark body { background: #111827; }
+
+/* Neutralize the former yellow theme across existing screens without changing behavior. */
+.bg-yellow-50 { background-color: #f7f6f3 !important; }
+.bg-yellow-100 { background-color: #eeeae4 !important; }
+.bg-yellow-200 { background-color: #eeeae4 !important; }
+.bg-yellow-300 { background-color: #171717 !important; }
+.bg-yellow-400 { background-color: #303030 !important; }
+.bg-yellow-500 { background-color: #737373 !important; }
+.bg-yellow-600 { background-color: #525252 !important; }
+.text-yellow-700, .text-yellow-600 { color: #404040 !important; }
+.text-yellow-300 { color: #e7e5e4 !important; }
+.border-yellow-200, .border-yellow-300, .border-yellow-400, .border-yellow-500 { border-color: #d6d3d1 !important; }
+.hover\:bg-yellow-400:hover, .hover\:bg-yellow-500:hover { background-color: #303030 !important; }
+.hover\:text-yellow-700:hover, .hover\:text-yellow-400:hover { color: #171717 !important; }
+.dark .dark\:text-yellow-300 { color: #d6d3d1 !important; }
+.dark .dark\:bg-yellow-900\/10, .dark .dark\:bg-yellow-900\/20, .dark .dark\:bg-yellow-900\/30 { background-color: rgb(255 255 255 / 0.06) !important; }
+.dark .dark\:border-yellow-400\/20, .dark .dark\:border-yellow-400\/30 { border-color: rgb(255 255 255 / 0.12) !important; }
+
+.estore-category img { will-change: transform; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; }
+}
+
+.bg-yellow-300.text-slate-900 { color: #ffffff !important; }
+.dark .bg-yellow-300.text-slate-900 { color: #ffffff !important; }
