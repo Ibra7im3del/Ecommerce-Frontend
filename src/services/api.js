@@ -1,8 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL:
-    import.meta.env.VITE_API_URL || "https://e-stoore.runasp.net/api",
+  baseURL: import.meta.env.VITE_API_URL || "https://estoree.runasp.net/api",
   headers: {
     "Content-Type": "application/json",
   },
@@ -16,7 +15,7 @@ API.interceptors.request.use(
     }
     return config;
   },
-  (error) => Promise.reject(error)
+  (error) => Promise.reject(error),
 );
 
 API.interceptors.response.use(
@@ -24,13 +23,17 @@ API.interceptors.response.use(
   (error) => {
     const status = error.response?.status;
     const url = error.config?.url || "";
-    if (status === 401 && localStorage.getItem("token") && !url.includes("/auth/")) {
+    if (
+      status === 401 &&
+      localStorage.getItem("token") &&
+      !url.includes("/auth/")
+    ) {
       localStorage.removeItem("token");
       localStorage.removeItem("user");
       window.location.assign("/login");
     }
     return Promise.reject(error);
-  }
+  },
 );
 
 // استخراج رسالة خطأ مفهومة من رد السيرفر
