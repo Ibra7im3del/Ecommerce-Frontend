@@ -5,11 +5,6 @@ A responsive e-commerce web app built with **React**. It consumes the [E-Store R
 🔗 **Live demo:** https://e-store-psi-five.vercel.app
 🔗 **Backend repo:** https://github.com/Ibra7im3del/Ecommerce-Backend
 
-## 📸 Screenshots
-
-| Home | Cart | Checkout |
-|------|------|----------|
-| ![Home](screenshots/home.png) | ![Cart](screenshots/cart.png) | ![Checkout](screenshots/checkout.png) |
 
 ## ✨ Features
 
