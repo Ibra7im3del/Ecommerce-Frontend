@@ -1,4 +1,3 @@
-
 import React, { useState, useEffect, useRef } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { Search, ArrowRight, ArrowLeft } from "lucide-react";
@@ -186,7 +185,11 @@ export default function Home({ lang = "ar", setSearchTerm }) {
           </div>
 
           {/* العنوان الرئيسي */}
-          <h1 className="max-w-4xl text-[2.65rem] leading-[1.08] text-slate-950 sm:text-5xl lg:text-[3.8rem]">
+          <h1
+            className={`max-w-4xl leading-[1.08] text-slate-950 sm:text-5xl lg:text-[3.8rem] ${
+              ar ? "text-[2.65rem]" : "text-[2.25rem]"
+            }`}
+          >
             {ar ? (
               <>
                 كل اللي تحتاجه،
@@ -197,7 +200,7 @@ export default function Home({ lang = "ar", setSearchTerm }) {
               </>
             ) : (
               <>
-                <span className="block whitespace-nowrap font-extrabold tracking-[-0.045em]">
+                <span className="block font-extrabold tracking-[-0.045em] sm:whitespace-nowrap">
                   Everything you need,
                 </span>
 

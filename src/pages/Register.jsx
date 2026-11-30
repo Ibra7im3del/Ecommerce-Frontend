@@ -156,9 +156,6 @@ export default function Register({ lang = "ar" }) {
               <div className="absolute inset-y-0 start-0 flex items-center ps-4 pointer-events-none text-gray-400 dark:text-gray-500">
                 <Lock className="w-5 h-5" />
               </div>
-              <p className="mt-1.5 text-xs text-gray-500 dark:text-gray-400">
-                {t.passwordHint}
-              </p>
               <input
                 type={showPassword ? "text" : "password"}
                 value={password}
@@ -179,6 +176,9 @@ export default function Register({ lang = "ar" }) {
                 )}
               </button>
             </div>
+            <p className="mt-1.5 text-xs text-gray-500 dark:text-gray-400">
+              {t.passwordHint}
+            </p>
           </div>
 
           {/* Submit Button */}
