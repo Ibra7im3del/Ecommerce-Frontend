@@ -1,16 +1,62 @@
-# React + Vite
+# 🛒 E-Store — Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A responsive e-commerce web app built with **React**. It consumes the [E-Store REST API](https://github.com/Ibra7im3del/Ecommerce-Backend) (ASP.NET Core) and supports authentication, a shopping cart, and online payment.
 
-Currently, two official plugins are available:
+🔗 **Live demo:** https://e-store-psi-five.vercel.app
+🔗 **Backend repo:** https://github.com/Ibra7im3del/Ecommerce-Backend
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📸 Screenshots
 
-## React Compiler
+| Home | Cart | Checkout |
+|------|------|----------|
+| ![Home](screenshots/home.png) | ![Cart](screenshots/cart.png) | ![Checkout](screenshots/checkout.png) |
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the Oxlint configuration
+- Browse and view products
+- User registration and login (JWT authentication)
+- Shopping cart
+- Checkout with cash on delivery or online card payment (Paymob)
+- Admin features protected by role-based authorization
+- Responsive design
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 🛠️ Tech Stack
+
+- React + Vite
+- JavaScript
+- REST API integration
+- Deployed on Vercel
+
+## 🚀 Getting Started
+
+```bash
+# 1. Clone the repo
+git clone https://github.com/Ibra7im3del/Ecommerce-Frontend.git
+cd Ecommerce-Frontend
+
+# 2. Install dependencies
+npm install
+
+# 3. Create a .env file in the project root
+VITE_API_URL=https://estoree.runasp.net
+
+# 4. Run the dev server
+npm run dev
+```
+
+To use a local backend, set `VITE_API_URL` to your local API address (for example `https://localhost:7000`).
+
+## 📁 Project Structure
+
+```
+src/
+├── components/
+├── pages/
+├── services/   # API calls
+└── ...
+```
+
+## 👤 Author
+
+**Ibrahim Adel** — Full-Stack .NET Developer
+[GitHub](https://github.com/Ibra7im3del) · [LinkedIn](https://linkedin.com/in/ibra7imadel)
